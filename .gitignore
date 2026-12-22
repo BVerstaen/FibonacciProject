@@ -1,0 +1,10 @@
+#Ignore C# project
+C#/.vs
+C#/FibonacciC#/bin
+C#/FibonacciC#/obj
+
+#Ignore C++ project
+C++/.vs
+C++/FibonacciC++/FibonacciC++.vcxproj.user
+C++/FibonacciC++/x64
+C++/x64
